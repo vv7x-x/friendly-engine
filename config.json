@@ -1,0 +1,9 @@
+{
+    "owner": "201228768422@s.whatsapp.net",
+    "maintenanceMode": false,
+    "features": {
+        "downloader": true,
+        "search": true,
+        "stickers": true
+    }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "2123",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "yt-dlp-exec": "latest",
+    "qrcode-terminal": "latest",
+    "pino": "latest",
+    "fs-extra": "latest",
+    "linkify-it": "latest",
+    "axios": "latest",
+    "uuid": "latest"
+  }
+}
